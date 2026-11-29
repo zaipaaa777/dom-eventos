@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de tareas</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <h1>Gestor de tareas</h1>
+
+    <div class="contenedor">
+
+        <h2>Agregar nueva tarea</h2>
+
+        <input type="text" id="tarea" placeholder="Escribe una tarea">
+
+        <select id="prioridad">
+            <option value="Baja">Baja</option>
+            <option value="Media">Media</option>
+            <option value="Alta">Alta</option>
+        </select>
+
+        <button id="agregar">Agregar tarea</button>
+
+        <p id="mensaje"></p>
+
+        <h2>Tareas pendientes: <span id="contador">0</span></h2>
+
+        <h2>Lista de tareas</h2>
+
+        <div class="filtros">
+            <button id="todas">Todas</button>
+            <button id="pendientes">Pendientes</button>
+            <button id="completadas">Completadas</button>
+        </div>
+
+        <ul id="listaTareas"></ul>
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

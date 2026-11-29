@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de registro</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <h1>Formulario de registro</h1>
+
+    <form id="formulario">
+
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre">
+        <p id="errorNombre" class="error"></p>
+
+        <label for="correo">Correo:</label>
+        <input type="text" id="correo">
+        <p id="errorCorreo" class="error"></p>
+
+        <label for="edad">Edad:</label>
+        <input type="number" id="edad">
+        <p id="errorEdad" class="error"></p>
+
+        <button type="submit">Registrarme</button>
+
+    </form>
+
+    <p id="mensaje"></p>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
